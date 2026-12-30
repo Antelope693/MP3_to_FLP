@@ -1,0 +1,6 @@
+id,kind,part,channel,start_s,end_s,key,velocity,label
+in,cue,,,0.000,,,,参考音频起点
+hit-a,note,Test,1,0.150,0.650,60,78,校准音
+hit-b,note,Test,1,0.650,0.900,60,60,同键轻击
+clip,span,Audio,,0.120,1.300,,,对齐窗口
+tail,cue,,,1.300,,,,检查释放尾音

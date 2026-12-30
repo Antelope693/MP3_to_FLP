@@ -1,0 +1,4 @@
+interface:
+  display_name: "MP3 到 FL Studio 可编辑工程"
+  short_description: "按真实演奏时间重编授权音频，整理 FL Studio 工程并复核整曲渲染"
+  default_prompt: "请用 $mp3-to-flp 处理我提供的音频，先做一段验证，再完成可编辑的 FL Studio 工程。"
